@@ -1,0 +1,16 @@
+{
+  "config_schema": 1,
+  "config_revision": "v21-default",
+  "interstitial_enabled": true,
+  "interstitial_min_wins": 3,
+  "interstitial_gap_wins": 3,
+  "interstitial_cooldown_s": 180,
+  "rewarded_enabled": true,
+  "rewarded_defeat_enabled": true,
+  "tuning_cost_percent": 100,
+  "practice_loss_points": 24,
+  "practice_replay_first": 24,
+  "practice_replay_mid": 12,
+  "practice_replay_late": 6,
+  "review_min_wins": 5
+}
